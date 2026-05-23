@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Support AI Helper</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="container">
+    <section class="card">
+      <h1>IT Support Helper</h1>
+      <p class="subtitle">
+        A simple tool that helps categorize common IT support issues and suggest next steps.
+      </p>
+
+      <label for="issueInput">Describe the issue:</label>
+      <p class="subtitle">
+        - My Wi-Fi is not working
+        - My computer is slow
+        - I forgot my password
+        - Printer is not connecting
+        - Software will not install  
+      </p>
+      <textarea id="issueInput" placeholder="Example: My Wi-Fi is not working..."></textarea>
+
+      <button onclick="analyzeIssue()">Analyze Issue</button>
+
+      <div id="result" class="result hidden">
+        <h2>Suggested Ticket Info</h2>
+        <p><strong>Category:</strong> <span id="category"></span></p>
+        <p><strong>Priority:</strong> <span id="priority"></span></p>
+        <p><strong>Suggested Step:</strong> <span id="step"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
